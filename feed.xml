@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Tutta la Tecnologia | Podcast</title>
+    <link>https://www.tuttalatecnologia.it/il-ritorno-del-microfilm-kodak-e-la-regola-del-backup-3-2-1/</link>
+    <description>Notizie di tecnologia spiegate in pochi minuti, con una dritta da provare. Dal sito Tutta La Tecnologia. Le puntate sono narrate con una voce sintetica.</description>
+    <language>it-IT</language>
+    <itunes:author>Tutta La Tecnologia</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Technology" />
+    <itunes:image href="https://fabrizioferrara-cpu.github.io/tutta-la-tecnologia-podcast/copertina.jpg" />
+    <atom:link href="https://fabrizioferrara-cpu.github.io/tutta-la-tecnologia-podcast/feed.xml" rel="self" type="application/rss+xml" />
+    <image>
+      <url>https://fabrizioferrara-cpu.github.io/tutta-la-tecnologia-podcast/copertina.jpg</url>
+      <title>Tutta la Tecnologia | Podcast</title>
+      <link>https://www.tuttalatecnologia.it/il-ritorno-del-microfilm-kodak-e-la-regola-del-backup-3-2-1/</link>
+    </image>
+    <item>
+      <title>Il ritorno del microfilm Kodak e la regola del backup 3-2-1</title>
+      <link>https://www.tuttalatecnologia.it/il-ritorno-del-microfilm-kodak-e-la-regola-del-backup-3-2-1/</link>
+      <guid isPermaLink="false">https://open.spotify.com/episode/7HoJ4qOmPUzK8OBBs33EcY</guid>
+      <pubDate>Fri, 11 Dec 2026 22:44:57 +0000</pubDate>
+      <description>Kodak torna a produrre microfilm per la conservazione a lungo termine. Nella puntata pilota, questa notizia è lo spunto per una prova semplice: recuperare una foto da un backup e aprirla senza toccare l'originale. Voce narrante sintetica. Sigla ed effetti originali.</description>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>181</itunes:duration>
+      <enclosure url="https://www.tuttalatecnologia.it/wp-content/uploads/2026/12/1-tlt-pilota-senza-bip-39aa9b55.mp3" length="2890029" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>
